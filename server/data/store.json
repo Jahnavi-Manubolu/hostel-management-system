@@ -1,0 +1,159 @@
+{
+  "users": [
+    {
+      "id": "u-admin-1",
+      "name": "Hostel Admin",
+      "email": "admin@hms.com",
+      "phone": "9999999991",
+      "role": "admin",
+      "roleId": "ADM001",
+      "block": "Main Office",
+      "passwordHash": "$2a$10$idOWlf4fljTAlzwNPKOWYu25Sx0R8y2vDjj20ntmqmJNUu2uTTQq6"
+    },
+    {
+      "id": "u-warden-1",
+      "name": "Hostel Warden",
+      "email": "warden@hms.com",
+      "phone": "9999999992",
+      "role": "warden",
+      "roleId": "WRD001",
+      "block": "B-Block",
+      "passwordHash": "$2a$10$9mR4lSN.0qoEK9HdTnInWObpA3wMEeem7M/s6iTxDrpn1f5CPCFxq"
+    },
+    {
+      "id": "u-student-1",
+      "name": "Student User",
+      "email": "student@hms.com",
+      "phone": "9999999993",
+      "role": "student",
+      "roleId": "STD0001",
+      "block": "A-Block",
+      "passwordHash": "$2a$10$nXQSECA/8cVi9GORflj/TOUF2zb6/j4/L1Ly7j51j1OJYFjR3kGIm"
+    },
+    {
+      "id": "5fcc6b5a-9127-44ec-966a-4f6904ef4d13",
+      "name": "shaik sabeena",
+      "email": "sabeena@hms.com",
+      "phone": "9347100456",
+      "role": "admin",
+      "roleId": "ADM002",
+      "block": "admin block",
+      "passwordHash": "$2a$10$ujz7h/vLpXK4qMCuk2EuSutszTrRuuG.a0aFkhuNfluwY2K8aq7kW"
+    },
+    {
+      "id": "4496ec72-8e7a-4b61-afa9-bf902d7da25b",
+      "name": "jahnavi",
+      "email": "janu@hms.com",
+      "phone": "9347100456",
+      "role": "warden",
+      "roleId": "WRD002",
+      "block": "ganga",
+      "passwordHash": "$2a$10$AnBh.K5M.vKfGjjFDcNaROJrKj/gkSZKE4a2KINYEjff.2PpQxovS"
+    },
+    {
+      "id": "8b9b9caa-333d-43f9-a05b-46f77317186a",
+      "name": "Jahnavi",
+      "email": "jahnavi@gmail.com",
+      "phone": "9701603938",
+      "role": "admin",
+      "roleId": "ADM004",
+      "block": "Narmada",
+      "passwordHash": "$2a$10$tXTCxd.P9saYBXtkuDs5WuLo9mhdGEyPWG7bI.KFaqErrKozU47rK"
+    },
+    {
+      "id": "d1228d39-adb8-47a9-90e4-44cbad19e7e6",
+      "name": "Janu",
+      "email": "janu@gmail.com",
+      "phone": "9701603938",
+      "role": "warden",
+      "roleId": "WRD004",
+      "block": "Narmada",
+      "passwordHash": "$2a$10$k68f95oGAgBWewwkj3SrseHriu0wBe4xmXiH5DQcn.JuiTivGbElq"
+    },
+    {
+      "id": "ebcf642f-00ea-4a96-b247-8da6a595ce04",
+      "name": "Manubolu Jahnavi",
+      "email": "jahnavimanubolu@gmail.com",
+      "phone": "9701603938",
+      "role": "student",
+      "roleId": "STD004",
+      "block": "Narmada",
+      "passwordHash": "$2a$10$X76Ax9BdwmdPMfrRIg7N9ur1wc2oU3FYFFomlxTmTHqP7kIXuyRWa"
+    }
+  ],
+  "students": [
+    {
+      "id": "STU0001",
+      "name": "Student User",
+      "email": "student@hms.com",
+      "phone": "9999999993",
+      "course": "B.Tech",
+      "year": "2",
+      "guardian": "Parent User",
+      "block": "A-Block",
+      "roomNo": "A-101",
+      "userId": "u-student-1"
+    },
+    {
+      "id": "STU0002",
+      "name": "Manubolu Jahnavi",
+      "email": "jahnavimanubolu@gmail.com",
+      "phone": "9701603938",
+      "course": "Not assigned",
+      "year": "1",
+      "guardian": "Not provided",
+      "block": "Narmada",
+      "roomNo": "Unassigned",
+      "userId": "ebcf642f-00ea-4a96-b247-8da6a595ce04"
+    }
+  ],
+  "rooms": [
+    {
+      "roomNo": "A-101",
+      "block": "A-Block",
+      "capacity": 2,
+      "occupancy": 1,
+      "assignedStudentIds": [
+        "STU0001"
+      ]
+    },
+    {
+      "roomNo": "A-102",
+      "block": "A-Block",
+      "capacity": 2,
+      "occupancy": 0,
+      "assignedStudentIds": []
+    },
+    {
+      "roomNo": "B-201",
+      "block": "B-Block",
+      "capacity": 3,
+      "occupancy": 0,
+      "assignedStudentIds": []
+    }
+  ],
+  "fees": [
+    {
+      "id": "FEE001",
+      "studentId": "STU0001",
+      "amount": 45000,
+      "mode": "UPI",
+      "transactionId": "TXN-10001",
+      "receiptId": "RCP-10001",
+      "status": "paid",
+      "date": "2026-04-20"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "CMP001",
+      "studentId": "STU0001",
+      "title": "Water leakage",
+      "description": "Water leakage near washroom in A-101.",
+      "status": "in_progress",
+      "createdAt": "2026-04-22T07:30:00.000Z",
+      "updatedAt": "2026-04-26T06:05:13.428Z",
+      "updatedBy": "5fcc6b5a-9127-44ec-966a-4f6904ef4d13"
+    }
+  ]
+}
